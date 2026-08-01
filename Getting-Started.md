@@ -8,7 +8,8 @@
 
 ## Setup
 ```bash
-git clone https://github.com/arts009009009/Elite-Tech-Shop.git
+install backend and frontend
 cd Elite-Tech-Shop
 pnpm install
 pnpm dev
+pnpm backend
