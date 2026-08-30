@@ -8,7 +8,6 @@ This wiki is your central hub for setup, contribution, architecture, and release
 ## 📚 Explore the Wiki
 - [🚀 Getting Started](./Getting-Started) — install, run, and test locally
 - [🏗️ Architecture](./Architecture) — frontend, backend, and environment layers
-- [📦 Release Notes](./Release-Notes) — track Canary builds and stable drops
 - [🔒 Security Policy](./Security) — supported versions and reporting guidelines
 - [🤝 Contributing](./Contributing) — fork, branch, PR flow, and coding standards
 ---
